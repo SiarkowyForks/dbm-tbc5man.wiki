@@ -48,6 +48,7 @@ events, and finally starts the capture.
 ```
 /! -all
 /! stop
+/console reloadui
 ```
 
 This macro, similarly, clears any registered events, then stops the ongoing capture.
