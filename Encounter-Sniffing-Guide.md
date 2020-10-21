@@ -52,6 +52,8 @@ events, and finally starts the capture.
 ```
 
 This macro, similarly, clears any registered events, then stops the ongoing capture.
+Finally, it performs an interface reload to save addon data to disk; read below for
+why this is necessary.
 
 Now, whenever you are about to attempt the boss of interest, you hit the
 Capture Start macro, preferably a few seconds before the pull. Incident will
